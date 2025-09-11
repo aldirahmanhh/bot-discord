@@ -74,7 +74,7 @@ Lihat panduan lengkap di: [📁 windows/README_WINDOWS.md](windows/README_WINDOW
 
 ## 📝 License
 
-Proyek ini dibuat untuk komunitas GTID. Silakan gunakan dan modifikasi sesuai kebutuhan.
+Proyek ini dibuat untuk komunitas GTID Tidak Untuk diperjualbelikan.
 
 ## 🤝 Support
 
